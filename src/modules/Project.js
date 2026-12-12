@@ -1,18 +1,29 @@
 export default function Project(props) {
     
-    const { name, description, link, imageLink, technologies, technologyLinks } = props;
+    const { name, description, link, liveLink, imageLink, technologies, technologyLinks } = props;
 
     return (
-        <div className="flex flex-col w-full mb-4 rounded-lg bg-slate-800 transition-shadow hover:shadow-lg hover:shadow-black/30">
+        <div className="flex flex-col w-full mb-4 rounded-xl bg-slate-800 border-white border">
 
             <img src={imageLink} alt={name} className="w-full object-cover rounded-t-lg" />
 
             <div className="w-full">
 
-                <a href={link} className="flex items-center p-4 text-xl font-bold rounded-full hover:underline w-fit">
-                    {name}
-                    <i className="ml-1 text-sm fa-solid fa-arrow-up-right-from-square" />
-                </a>
+                <div className="flex flex-wrap items-center justify-between pr-4">
+
+                    <a href={link} target="_blank" rel="noopener noreferrer" className="flex items-center p-4 text-xl font-bold rounded-full hover:underline w-fit">
+                        {name}
+                        <i className="text-lg p-1 ml-1 text-base fa-brands fa-github" />
+                    </a>
+
+                    {liveLink && (
+                        <a href={liveLink} target="_blank" rel="noopener noreferrer" className="flex items-center px-3 py-1 text-sm font-semibold border border-white/30 rounded-full hover:underline hover:border-white w-fit">
+                            Live
+                            <i className="ml-1 text-xs fa-solid fa-arrow-up-right-from-square" />
+                        </a>
+                    )}
+
+                </div>
 
                 <p className="px-4 max-w-full break-words">{description}</p>
 
