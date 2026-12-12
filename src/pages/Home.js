@@ -81,7 +81,24 @@ export default function Home() {
                 >
                     <h2 className="mb-4 text-3xl font-bold">Projects</h2>
                     <div className="flex flex-col items-start">
-                        <Project name="Portfolio Website" description="This website :D" link="https://loganwitte.vercel.app" technologies={["React","Tailwind CSS"]} technologyLinks={["https://reactjs.org/","https://tailwindcss.com/"]} />
+                        
+                        <Project 
+                            name="Portfolio Website" 
+                            description="This website :D" 
+                            link="https://loganwitte.vercel.app" 
+                            imageLink="temp.png" technologies={["React","Tailwind CSS"]} 
+                            technologyLinks={["https://reactjs.org/","https://tailwindcss.com/"]} 
+                        />
+                        
+                        <Project 
+                            name="LoganLifts" 
+                            description="All-in-one lifting platform. Track lifts, view PR's, and plan your next workout all in one spot!" 
+                            link="https://loganlifts.app" 
+                            imageLink="loganlifts.png" 
+                            technologies={[]} 
+                            technologyLinks={[]} 
+                        />
+
                     </div>
                 
                 </section>

@@ -1,4 +1,4 @@
-/* Idk why tailwind is giving these warnings, just ignore them */
+/* These warnings may be ignored */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
