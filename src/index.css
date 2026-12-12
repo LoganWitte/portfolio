@@ -1,4 +1,4 @@
-/* These warnings may be ignored */
+/* Idk why tailwind is giving these warnings, just ignore them */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -15,7 +15,12 @@ html, body {
   width: 100%;
 }
 
-* {
-  overflow-x: hidden;
-  scroll-behavior: smooth;
+html {
+  background-color: #0F172A;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
 }

@@ -1,11 +1,11 @@
 {
   "short_name": "LoganWitte",
   "name": "Logan Witte Portfolio",
-  "description": "Portfolio website for Logan Witte, Computer Science Student at UCF.",
+  "description": "Portfolio website for Logan Witte, software developer and UCF Computer Science graduate.",
   "start_url": ".",
   "display": "standalone",
-  "background_color": "#042A2B",
-  "theme_color": "#042A2B",
+  "background_color": "#0F172A",
+  "theme_color": "#0F172A",
   "orientation": "portrait",
   "icons": [
     {
